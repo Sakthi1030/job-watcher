@@ -22,6 +22,7 @@
 - Cisco (HTTPError)
 - Intel (HTTPError)
 - HP (HTTPError)
+- Target (HTTPError)
 - Novartis (HTTPError)
 - AstraZeneca (HTTPError)
 - GSK (HTTPError)
