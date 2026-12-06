@@ -1,4 +1,4 @@
-# New matching jobs, 05 Dec 2026
+# New matching jobs, 06 Dec 2026
 
 0 new matches.
 
@@ -22,7 +22,6 @@
 - Cisco (HTTPError)
 - Intel (HTTPError)
 - HP (HTTPError)
-- Target (HTTPError)
 - Novartis (HTTPError)
 - AstraZeneca (HTTPError)
 - GSK (HTTPError)
