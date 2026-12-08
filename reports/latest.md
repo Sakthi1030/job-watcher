@@ -1,11 +1,12 @@
-# New matching jobs, 07 Dec 2026
+# New matching jobs, 08 Dec 2026
 
-2 new matches.
+3 new matches.
 
 | Company | Role | Location | Experience | Fit | Link |
 |---|---|---|---|---|---|
-| Bosch | Microsoft Fabric Platform Administrator | bengaluru, India | 3+ yrs | 55 (The candidate has strong Microsoft Fabric and Power BI skills and holds the DP-700 certification, but the role requires 3-8 years of experience while the candidate has about 1.75 years and targets platform administration rather than data/analytics engineering.) | [Open](https://jobs.smartrecruiters.com/BoschGroup/744000165700455) |
-| Accenture | Data Engineer | Chennai, India | 3+ yrs | 40 (The candidate has only about 1.75 years of experience, falling short of the required 3+ years and Senior Analyst career level.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5946011-S2077242_en&title=Data+Engineer) |
+| Accenture | I&F Decision Sci Practitioner Analyst | Bengaluru, India | 2+ yrs | 75 (The candidate has strong SQL and Power BI skills and an MSc, but the role asks for 2-5 years of experience and specific banking domains/SAS which the candidate lacks.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=R00368917_en&title=I%26F+Decision+Sci+Practitioner+Analyst) |
+| Accenture | I&F Decision Sci Practitioner Analyst | Bengaluru, India | 2+ yrs | 75 (The candidate has strong Power BI, SQL, Python, and Snowflake skills fitting the analyst role, but requires SAS and a slightly higher experience range (2-5 years vs candidate's ~1.75 years).) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=R00368913_en&title=I%26F+Decision+Sci+Practitioner+Analyst) |
+| Accenture | I&F Decision Sci Practitioner Analyst | Bengaluru, India | 2+ yrs | 75 (The candidate has strong SQL and Power BI skills and an MSc, but the role asks for 2-5 years and requires SAS and banking domain experience.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=R00368912_en&title=I%26F+Decision+Sci+Practitioner+Analyst) |
 
 ## Sources that failed this run
 
@@ -20,7 +21,6 @@
 - BlackRock (HTTPError)
 - Broadridge (HTTPError)
 - SS&C (HTTPError)
-- FIS (HTTPError)
 - Adobe (HTTPError)
 - NVIDIA (HTTPError)
 - Cisco (HTTPError)
