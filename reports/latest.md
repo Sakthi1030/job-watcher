@@ -1,7 +1,10 @@
-# New matching jobs, 08 Dec 2026
+# New matching jobs, 09 Dec 2026
 
-0 new matches.
+1 new matches.
 
+| Company | Role | Location | Experience | Fit | Link |
+|---|---|---|---|---|---|
+| Accenture | Data Engineer | Bengaluru, India | 3+ yrs | 40 (The candidate has strong data engineering and Python/ML education, but the role strictly requires 3+ years of experience specifically in Machine Learning, exceeding the candidate's total professional experience.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5946274-S2077282_en&title=Data+Engineer) |
 
 ## Sources that failed this run
 
@@ -14,7 +17,6 @@
 - Mastercard (HTTPError)
 - State Street (HTTPError)
 - BlackRock (HTTPError)
-- Broadridge (HTTPError)
 - SS&C (HTTPError)
 - FIS (HTTPError)
 - Adobe (HTTPError)
