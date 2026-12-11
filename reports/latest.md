@@ -1,10 +1,7 @@
-# New matching jobs, 10 Dec 2026
+# New matching jobs, 11 Dec 2026
 
-1 new matches.
+0 new matches.
 
-| Company | Role | Location | Experience | Fit | Link |
-|---|---|---|---|---|---|
-| Capgemini | Data Engineer | Bangalore, India | not stated | 45 (The candidate has strong Python, SQL, and Spark skills, but the role asks for advanced multi-cloud and streaming technologies beyond their core experience.) | [Open](https://careers.capgemini.com/job/Bangalore-Data-Engineer/1464919933/) |
 
 ## Sources that failed this run
 
