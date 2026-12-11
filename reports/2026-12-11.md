@@ -25,6 +25,4 @@
 - Target (HTTPError)
 - Novartis (HTTPError)
 - AstraZeneca (HTTPError)
-- GSK (HTTPError)
-- Unilever (HTTPError)
 - Maersk (HTTPError)
