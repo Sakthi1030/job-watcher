@@ -1,4 +1,4 @@
-# New matching jobs, 13 Dec 2026
+# New matching jobs, 14 Dec 2026
 
 0 new matches.
 
@@ -11,7 +11,6 @@
 - Equifax (HTTPError)
 - LSEG (HTTPError)
 - Thomson Reuters (HTTPError)
-- Mastercard (HTTPError)
 - State Street (HTTPError)
 - BlackRock (HTTPError)
 - Broadridge (HTTPError)
@@ -25,6 +24,5 @@
 - Target (HTTPError)
 - Novartis (HTTPError)
 - AstraZeneca (HTTPError)
-- GSK (HTTPError)
 - Unilever (HTTPError)
 - Maersk (HTTPError)
