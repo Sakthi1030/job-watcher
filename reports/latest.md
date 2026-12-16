@@ -6,13 +6,16 @@
 ## Sources that failed this run
 
 - PwC (HTTPError)
+- Kyndryl (HTTPError)
 - Thoughtworks (HTTPError)
+- Equifax (HTTPError)
 - LSEG (HTTPError)
 - Thomson Reuters (HTTPError)
 - Mastercard (HTTPError)
 - State Street (HTTPError)
 - BlackRock (HTTPError)
 - Broadridge (HTTPError)
+- SS&C (HTTPError)
 - FIS (HTTPError)
 - Adobe (HTTPError)
 - NVIDIA (HTTPError)
