@@ -1,4 +1,4 @@
-# New matching jobs, 16 Dec 2026
+# New matching jobs, 17 Dec 2026
 
 0 new matches.
 
@@ -13,7 +13,6 @@
 - Thomson Reuters (HTTPError)
 - Mastercard (HTTPError)
 - State Street (HTTPError)
-- BlackRock (HTTPError)
 - Broadridge (HTTPError)
 - SS&C (HTTPError)
 - FIS (HTTPError)
