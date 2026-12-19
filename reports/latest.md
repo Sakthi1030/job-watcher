@@ -6,7 +6,6 @@
 ## Sources that failed this run
 
 - PwC (HTTPError)
-- Kyndryl (HTTPError)
 - Thoughtworks (HTTPError)
 - Equifax (HTTPError)
 - LSEG (HTTPError)
@@ -18,7 +17,6 @@
 - SS&C (HTTPError)
 - FIS (HTTPError)
 - Adobe (HTTPError)
-- NVIDIA (HTTPError)
 - Cisco (HTTPError)
 - Intel (HTTPError)
 - HP (HTTPError)
