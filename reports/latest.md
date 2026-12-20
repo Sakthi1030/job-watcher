@@ -1,4 +1,4 @@
-# New matching jobs, 19 Dec 2026
+# New matching jobs, 20 Dec 2026
 
 0 new matches.
 
@@ -6,6 +6,7 @@
 ## Sources that failed this run
 
 - PwC (HTTPError)
+- Kyndryl (HTTPError)
 - Thoughtworks (HTTPError)
 - Equifax (HTTPError)
 - LSEG (HTTPError)
@@ -17,6 +18,7 @@
 - SS&C (HTTPError)
 - FIS (HTTPError)
 - Adobe (HTTPError)
+- NVIDIA (HTTPError)
 - Cisco (HTTPError)
 - Intel (HTTPError)
 - HP (HTTPError)
