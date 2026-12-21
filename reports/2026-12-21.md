@@ -4,7 +4,7 @@
 
 | Company | Role | Location | Experience | Fit | Link |
 |---|---|---|---|---|---|
-| Accenture | Data Engineer | Bengaluru, India | 3+ yrs | 50 (The candidate has strong Python, SQL, and data engineering skills, but the role asks for a minimum of 3 years of experience in data science/engineering, whereas the candidate has about 1.75 years.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5821949-S2076277_en&title=Data+Engineer) |
+| Deloitte USI | Analyst - Research and Insights - Strategy & Operations - Hyderabad | Hyderabad, Telangana, India, India | 2+ yrs | 82 (The candidate has strong matching skills in Power BI, Power Query, analytics, and automation, and is based in Chennai with openness to Hyderabad, though the role leans slightly more toward strategy and operations than core data engineering.) | [Open](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/DTTL-EH27-Global-ES-Support-R-I-L25-Analyst-Strategy-Operations-Hyderabad/375839) |
 
 ## Sources that failed this run
 
@@ -23,6 +23,7 @@
 - FIS (HTTPError)
 - Adobe (HTTPError)
 - NVIDIA (HTTPError)
+- Cisco (HTTPError)
 - Intel (HTTPError)
 - HP (HTTPError)
 - Target (HTTPError)
