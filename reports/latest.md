@@ -1,10 +1,11 @@
-# New matching jobs, 21 Dec 2026
+# New matching jobs, 22 Dec 2026
 
-1 new matches.
+2 new matches.
 
 | Company | Role | Location | Experience | Fit | Link |
 |---|---|---|---|---|---|
-| Deloitte USI | Analyst - Research and Insights - Strategy & Operations - Hyderabad | Hyderabad, Telangana, India, India | 2+ yrs | 82 (The candidate has strong matching skills in Power BI, Power Query, analytics, and automation, and is based in Chennai with openness to Hyderabad, though the role leans slightly more toward strategy and operations than core data engineering.) | [Open](https://usijobs.deloitte.com/en_US/careersUSI/JobDetail/DTTL-EH27-Global-ES-Support-R-I-L25-Analyst-Strategy-Operations-Hyderabad/375839) |
+| Accenture | I&F Decision Sci Practitioner Analyst | Bengaluru, India | 3+ yrs | 50 (The candidate has the required Power BI and data analysis skills, but the role asks for 3 to 5 years of experience and domain knowledge in logistics and supply chain which the candidate lacks.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01680216_en&title=I%26F+Decision+Sci+Practitioner+Analyst) |
+| Accenture | I&F Decision Sci Practitioner Analyst | Bengaluru, India | 3+ yrs | 45 (The candidate matches the Power BI and data analysis skills, but the role requires 3 to 5 years of experience and supply chain domain expertise.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=AIOC-S01680221_en&title=I%26F+Decision+Sci+Practitioner+Analyst) |
 
 ## Sources that failed this run
 
