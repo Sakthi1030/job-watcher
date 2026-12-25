@@ -1,10 +1,7 @@
 # New matching jobs, 25 Dec 2026
 
-1 new matches.
+0 new matches.
 
-| Company | Role | Location | Experience | Fit | Link |
-|---|---|---|---|---|---|
-| Accenture | Custom Software Engineer | Bengaluru, India | not stated | 90 (The candidate has strong Power BI and data modeling skills, matches the 0-2 years experience requirement, and is open to Bengaluru.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5988867-S2081102_en&title=Custom+Software+Engineer) |
 
 ## Sources that failed this run
 
