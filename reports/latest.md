@@ -1,4 +1,4 @@
-# New matching jobs, 25 Dec 2026
+# New matching jobs, 26 Dec 2026
 
 0 new matches.
 
@@ -27,5 +27,4 @@
 - Novartis (HTTPError)
 - AstraZeneca (HTTPError)
 - GSK (HTTPError)
-- Unilever (HTTPError)
 - Maersk (HTTPError)
