@@ -1,27 +1,25 @@
 # New matching jobs, 31 Dec 2026
 
-1 new matches.
+2 new matches.
 
 | Company | Role | Location | Experience | Fit | Link |
 |---|---|---|---|---|---|
-| Accenture | Data Engineer | Bengaluru, India | 3+ yrs | 50 (The candidate has strong matching skills in Databricks and PySpark, but falls short of the minimum 3 years of experience required for this Senior Analyst role.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5507034-S2057502_en&title=Data+Engineer) |
+| Thomson Reuters | Software Engineer, BI Platform | India, Bengaluru, Karnataka, India | 3+ yrs | 90 (The candidate has strong hands-on experience with Microsoft Fabric, Power BI, DAX, Power Query, Python, and GitHub, perfectly aligning with the role's primary requirements.) | [Open](https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/India-Bengaluru-Karnataka/Software-Engineer--BI-Platform_JREQ207012) |
+| Accenture | Data Engineer | Bengaluru, India | 3+ yrs | 40 (The candidate has about 1.75 years of experience while the role requires a minimum of 3 years and lacks Snowflake experience.) | [Open](https://www.accenture.com/in-en/careers/jobdetails?id=ATCI-5945390-S2081528_en&title=Data+Engineer) |
 
 ## Sources that failed this run
 
 - Capgemini (HTTPError)
 - PwC (HTTPError)
-- Kyndryl (HTTPError)
 - Thoughtworks (HTTPError)
 - Equifax (HTTPError)
 - LSEG (HTTPError)
-- Thomson Reuters (HTTPError)
 - Mastercard (HTTPError)
 - State Street (HTTPError)
 - BlackRock (HTTPError)
 - Broadridge (HTTPError)
 - SS&C (HTTPError)
 - FIS (HTTPError)
-- Adobe (HTTPError)
 - NVIDIA (HTTPError)
 - Cisco (HTTPError)
 - Intel (HTTPError)
